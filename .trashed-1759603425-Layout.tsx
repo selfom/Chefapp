@@ -1,0 +1,1 @@
+import Head from 'next/head'; export default function Layout({children, title='ChefApp'}){ return (<div className="container p-6"><Head><title>{title}</title></Head>{children}</div>); }

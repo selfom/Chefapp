@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function Sidebar(){ return (<aside className="card"><nav className="flex flex-col gap-2"><Link href="/">Dashboard</Link><Link href="/auth/signin">Ingresar</Link><Link href="/auth/signup">Registro</Link></nav></aside>); }

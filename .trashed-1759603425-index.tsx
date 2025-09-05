@@ -1,0 +1,1 @@
+import Layout from '@/components/Layout'; export default function Home(){ return (<Layout><div className="card"><h1 className="text-2xl font-bold">ChefApp (Auth demo)</h1><p>Usa Registro/Ingreso para probar.</p></div></Layout>) }
